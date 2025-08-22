@@ -1,1 +1,1 @@
-# atividade-formulario
+Este é um formulário simples de interação feito com HTML, com campos básicos para preenchimento de dados pessoais e uma área para mensagem. O formulário também oferece a opção de escolha do modelo de trabalho
